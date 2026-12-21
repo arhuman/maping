@@ -3,7 +3,7 @@ module github.com/arhuman/maping/example
 go 1.26.5
 
 require (
-	github.com/ClickHouse/clickhouse-go/v2 v2.51.0
+	github.com/ClickHouse/clickhouse-go/v2 v2.52.0
 	github.com/arhuman/maping/client v0.13.0
 	github.com/gin-gonic/gin v1.12.0
 	github.com/stretchr/testify v1.12.1
@@ -13,8 +13,8 @@ require go.yaml.in/yaml/v3 v3.0.5 // indirect
 
 require (
 	connectrpc.com/connect v1.21.1 // indirect
-	github.com/ClickHouse/ch-go v0.75.0 // indirect
-	github.com/andybalholm/brotli v1.2.7 // indirect
+	github.com/ClickHouse/ch-go v0.76.0 // indirect
+	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/arhuman/maping/client/gin v0.0.0
 	github.com/arhuman/maping/proto v0.13.0 // indirect
 	github.com/bytedance/gopkg v0.1.3 // indirect
